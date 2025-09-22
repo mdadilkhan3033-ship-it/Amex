@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Motors | i8</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+            color: #e5e5e5;
+            overflow-x: hidden;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .animated-gradient {
+            background: linear-gradient(-45deg, #1a1a1a, #2a2a2a, #1a1a1a, #2a2a2a);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#1a1a1a] text-[#e5e5e5]">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 py-4 px-6 md:px-12 bg-black bg-opacity-30 backdrop-filter backdrop-blur-lg flex justify-between items-center transition-all duration-300">
+        <div class="text-2xl font-bold tracking-wider">
+            APEX MOTORS
+        </div>
+        <nav class="hidden md:flex space-x-8 text-sm font-semibold uppercase">
+            <a href="#hero" class="hover:text-[#00ffc8] transition-colors duration-300">Home</a>
+            <a href="#features" class="hover:text-[#00ffc8] transition-colors duration-300">Features</a>
+            <a href="#gallery" class="hover:text-[#00ffc8] transition-colors duration-300">Gallery</a>
+            <a href="#specs" class="hover:text-[#00ffc8] transition-colors duration-300">Specifications</a>
+            <a href="#reserve" class="hover:text-[#00ffc8] transition-colors duration-300">Reserve</a>
+        </nav>
+        <a href="#reserve" class="bg-[#00ffc8] text-[#1a1a1a] font-bold px-6 py-2 rounded-full shadow-lg hover:bg-white transition-colors duration-300 hidden md:block">Reserve Now</a>
+        <!-- Mobile menu button -->
+        <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="fixed top-0 left-0 w-full h-full bg-black bg-opacity-90 z-40 transform -translate-x-full transition-transform duration-300 md:hidden flex flex-col items-center justify-center space-y-8">
+        <a href="#hero" class="text-3xl font-bold text-white hover:text-[#00ffc8]">Home</a>
+        <a href="#features" class="text-3xl font-bold text-white hover:text-[#00ffc8]">Features</a>
+        <a href="#gallery" class="text-3xl font-bold text-white hover:text-[#00ffc8]">Gallery</a>
+        <a href="#specs" class="text-3xl font-bold text-white hover:text-[#00ffc8]">Specifications</a>
+        <a href="#reserve" class="text-3xl font-bold text-white hover:text-[#00ffc8]">Reserve</a>
+        <button id="close-menu-button" class="absolute top-6 right-6 focus:outline-none">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+
+    <main class="relative">
+        <!-- Hero Section -->
+        <section id="hero" class="relative min-h-screen flex items-center justify-center p-4 md:p-12 text-center overflow-hidden">
+            <!-- Background Image Placeholder for AI Image -->
+            <div class="absolute inset-0 z-0 bg-center bg-cover" style="background-image: url('https://placehold.co/1920x1080/1a1a1a/00ffc8?text=Apex+Motors+i8+Concept');"></div>
+            <div class="absolute inset-0 z-10 bg-black opacity-60"></div>
+
+            <div class="relative z-20 max-w-4xl mx-auto space-y-6 fade-in">
+                <h1 class="text-5xl md:text-7xl font-bold uppercase tracking-wider leading-tight">
+                    The Future Is Electric.
+                </h1>
+                <p class="text-lg md:text-xl font-medium max-w-2xl mx-auto">
+                    Introducing the Apex Motors i8, a revolution in electric performance and design. Experience the pinnacle of automotive innovation.
+                </p>
+                <a href="#reserve" class="inline-block mt-8 bg-[#00ffc8] text-[#1a1a1a] font-bold py-4 px-12 rounded-full shadow-xl hover:bg-white transform hover:scale-105 transition-all duration-300">
+                    Reserve Yours
+                </a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 px-4 md:px-12 fade-in">
+            <h2 class="text-4xl font-bold text-center mb-16 uppercase">Unmatched Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
+                <!-- Feature 1 -->
+                <div class="bg-[#2a2a2a] p-8 rounded-xl shadow-lg flex flex-col items-center text-center space-y-4 transform hover:scale-105 transition-all duration-300">
+                    <svg class="w-16 h-16 text-[#00ffc8]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                    <h3 class="text-2xl font-semibold">Blazing Performance</h3>
+                    <p class="text-[#b3b3b3]">
+                        0-60 mph in a breathtaking 2.8 seconds. Instant torque delivers a thrilling, unmatched driving experience.
+                    </p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-[#2a2a2a] p-8 rounded-xl shadow-lg flex flex-col items-center text-center space-y-4 transform hover:scale-105 transition-all duration-300">
+                    <svg class="w-16 h-16 text-[#00ffc8]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h5.25v-2.25z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 21V3a1 1 0 011-1h2a1 1 0 011 1v18"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 21a1 1 0 01-1 1H9a1 1 0 01-1-1m5 0a1 1 0 001 1h2a1 1 0 001-1M12 2v20"></path>
+                    </svg>
+                    <h3 class="text-2xl font-semibold">Superior Range</h3>
+                    <p class="text-[#b3b3b3]">
+                        An estimated range of over 400 miles on a single charge, powered by a next-generation battery.
+                    </p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-[#2a2a2a] p-8 rounded-xl shadow-lg flex flex-col items-center text-center space-y-4 transform hover:scale-105 transition-all duration-300">
+                    <svg class="w-16 h-16 text-[#00ffc8]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0h6"></path>
+                    </svg>
+                    <h3 class="text-2xl font-semibold">Smart Technology</h3>
+                    <p class="text-[#b3b3b3]">
+                        An intuitive, AI-powered infotainment system and advanced driver assistance features for ultimate control.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-20 px-4 md:px-12 fade-in animated-gradient">
+            <h2 class="text-4xl font-bold text-center mb-16 uppercase">Dynamic Gallery</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                <div class="bg-[#2a2a2a] rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <!-- Placeholder for AI Image 1 -->
+                    <img src="https://placehold.co/800x600/222222/FFFFFF?text=Apex+Motors+i8+Front" alt="Apex Motors i8 front view" class="w-full h-auto object-cover">
+                </div>
+                <div class="bg-[#2a2a2a] rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <!-- Placeholder for AI Image 2 -->
+                    <img src="https://placehold.co/800x600/222222/FFFFFF?text=Apex+Motors+i8+Interior" alt="Apex Motors i8 interior" class="w-full h-auto object-cover">
+                </div>
+                <div class="bg-[#2a2a2a] rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <!-- Placeholder for AI Image 3 -->
+                    <img src="https://placehold.co/800x600/222222/FFFFFF?text=Apex+Motors+i8+Rear" alt="Apex Motors i8 rear view" class="w-full h-auto object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Specifications Section -->
+        <section id="specs" class="py-20 px-4 md:px-12 fade-in">
+            <h2 class="text-4xl font-bold text-center mb-16 uppercase">Specifications</h2>
+            <div class="max-w-4xl mx-auto bg-[#2a2a2a] p-8 md:p-12 rounded-xl shadow-lg">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 text-lg">
+                    <div class="flex flex-col space-y-2">
+                        <span class="font-bold text-[#00ffc8]">Battery</span>
+                        <span class="text-white">100 kWh</span>
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <span class="font-bold text-[#00ffc8]">Range (est.)</span>
+                        <span class="text-white">400+ miles</span>
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <span class="font-bold text-[#00ffc8]">0-60 mph</span>
+                        <span class="text-white">2.8 seconds</span>
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <span class="font-bold text-[#00ffc8]">Horsepower</span>
+                        <span class="text-white">750 hp</span>
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <span class="font-bold text-[#00ffc8]">Charging</span>
+                        <span class="text-white">DC Fast Charge (80% in 20 min)</span>
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <span class="font-bold text-[#00ffc8]">Top Speed</span>
+                        <span class="text-white">180 mph</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section id="reserve" class="py-20 px-4 md:px-12 fade-in">
+            <h2 class="text-4xl font-bold text-center mb-12 uppercase">Reserve Your Apex i8</h2>
+            <p class="text-center max-w-2xl mx-auto mb-10 text-[#b3b3b3]">
+                Be among the first to own the future of electric mobility. Fill out the form below to reserve your Apex Motors i8.
+            </p>
+            <div class="max-w-xl mx-auto bg-[#2a2a2a] p-8 rounded-xl shadow-xl border-t-4 border-[#00ffc8]">
+                <form id="reservation-form" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-semibold mb-2">Full Name</label>
+                        <input type="text" id="name" name="name" class="w-full p-3 rounded-lg bg-[#3a3a3a] border border-[#4a4a4a] focus:outline-none focus:ring-2 focus:ring-[#00ffc8] text-white transition-all duration-300" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-semibold mb-2">Email Address</label>
+                        <input type="email" id="email" name="email" class="w-full p-3 rounded-lg bg-[#3a3a3a] border border-[#4a4a4a] focus:outline-none focus:ring-2 focus:ring-[#00ffc8] text-white transition-all duration-300" required>
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-sm font-semibold mb-2">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="w-full p-3 rounded-lg bg-[#3a3a3a] border border-[#4a4a4a] focus:outline-none focus:ring-2 focus:ring-[#00ffc8] text-white transition-all duration-300">
+                    </div>
+                    <div class="text-sm text-center">
+                        <p class="text-[#b3b3b3]">A non-refundable reservation fee may apply.</p>
+                    </div>
+                    <button type="submit" class="w-full bg-[#00ffc8] text-[#1a1a1a] font-bold py-4 rounded-full shadow-lg hover:bg-white transform hover:scale-105 transition-all duration-300">
+                        Submit Reservation
+                    </button>
+                </form>
+                <div id="reservation-message" class="mt-4 hidden text-center p-4 rounded-lg text-white font-semibold"></div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black py-10 px-4 md:px-12 text-center text-sm text-[#888888]">
+            <p>&copy; 2024 Apex Motors. All Rights Reserved.</p>
+            <p class="mt-2">
+                <a href="#" class="hover:text-[#00ffc8] mx-2">Privacy Policy</a> |
+                <a href="#" class="hover:text-[#00ffc8] mx-2">Terms of Service</a>
+            </p>
+        </footer>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile menu functionality
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const closeMenuButton = document.getElementById('close-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.remove('-translate-x-full');
+            });
+
+            closeMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.add('-translate-x-full');
+            });
+
+            // Close menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('-translate-x-full');
+                });
+            });
+
+            // Form submission handler
+            const reservationForm = document.getElementById('reservation-form');
+            const reservationMessage = document.getElementById('reservation-message');
+
+            reservationForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // Simulating form submission
+                console.log('Form submitted!');
+                
+                // Show success message
+                reservationMessage.textContent = 'Thank you for your reservation! An Apex Motors representative will contact you shortly.';
+                reservationMessage.classList.remove('hidden');
+                reservationMessage.classList.add('bg-green-600');
+                
+                // Clear the form
+                reservationForm.reset();
+            });
+
+            // Fade-in on scroll effect
+            const faders = document.querySelectorAll('.fade-in');
+            const appearOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.5 // Trigger when 50% of the element is visible
+            });
+
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+        });
+    </script>
+</body>
+</html>
